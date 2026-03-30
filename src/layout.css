@@ -1,0 +1,138 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main Layout */
+.dashboard {
+  display: flex;
+  height: 100vh;
+  background: #0f172a;
+  color: white;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  width: 260px;
+  padding: 20px 15px;
+  background: linear-gradient(180deg, #020617, #0f172a);
+  border-right: 1px solid rgba(255,255,255,0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Logo */
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  padding-left: 10px;
+  letter-spacing: 0.5px;
+  color: #e2e8f0;
+}
+
+/* Menu */
+.menu {
+  list-style: none;
+}
+
+/* Menu Item */
+.menu li {
+  margin-bottom: 8px;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+}
+
+/* Sidebar Links */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  color: #cbd5f5;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+/* Hover Effect */
+.sidebar-link:hover {
+  background: rgba(59,130,246,0.15);
+  color: #60a5fa;
+}
+
+/* Active Link */
+.menu .active .sidebar-link {
+  background: rgba(59,130,246,0.2);
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+/* Icons */
+.sidebar-link svg {
+  font-size: 16px;
+}
+
+/* ================= SUBMENU ================= */
+.submenu {
+  margin-top: 5px;
+  margin-left: 30px;
+  list-style: none;
+}
+
+.submenu li {
+  margin-bottom: 5px;
+}
+
+.submenu a {
+  font-size: 13px;
+  color: #94a3b8;
+  text-decoration: none;
+  display: block;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.submenu a:hover {
+  background: rgba(255,255,255,0.05);
+  color: #e2e8f0;
+}
+
+/* Active submenu */
+.submenu .active a {
+  background: rgba(59,130,246,0.2);
+  color: #3b82f6;
+}
+
+/* ================= MAIN ================= */
+.main {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+}
+
+/* Scrollbar */
+.main::-webkit-scrollbar {
+  width: 6px;
+}
+
+.main::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+}
+
+/* ================= EXTRA POLISH ================= */
+
+/* Smooth hover lift */
+.menu li:hover {
+  transform: translateX(4px);
+}
+
+/* Glow effect on active */
+.menu .active {
+  box-shadow: 0 0 10px rgba(59,130,246,0.2);
+}
